@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.pdf
+*.log
+.venv/
+.env
+config/settings.json
