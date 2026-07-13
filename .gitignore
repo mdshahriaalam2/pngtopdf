@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 __pycache__/
 *.py[cod]
 *.pdf
@@ -5,3 +6,12 @@ __pycache__/
 .venv/
 .env
 config/settings.json
+=======
+__pycache__/
+*.py[cod]
+*.pdf
+*.log
+.venv/
+.env
+config/settings.json
+>>>>>>> 51f7236f0f96221bbb686d26ee1f58664c4d421d
